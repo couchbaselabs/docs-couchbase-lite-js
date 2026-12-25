@@ -43,7 +43,7 @@ note right of collection
 end note
 
 note right of db
-  One database per application
+  One or more databases per application
 end note
 
 @enduml
@@ -271,6 +271,9 @@ WARNING: Deleting a database is permanent and cannot be undone. All data, collec
 
 An application can open and use multiple databases simultaneously.
 Each database is stored separately in IndexedDB.
+
+If more than one user signs in to your app on the same device, create a database for each user.
+See xref:replication.adoc#multiple-users[Multiple Users on One Device].
 
 [#ex-multiple-dbs]
 .Using multiple databases
