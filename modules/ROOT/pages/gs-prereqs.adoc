@@ -30,7 +30,7 @@ The SDK also runs seamlessly in Progressive Web App (PWA) environments, enabling
 [#prerequisites]
 == Prerequisites
 
-A modern ES2022+ JavaScript environment is needed for execution as the SDK uses promises and async/await features. Node.js 22+ is also required for development and build tooling.
+Couchbase Lite JavaScript runs in a web browser that supports ES2022 or later, as the SDK uses promises and async/await features. Use Node.js 22 or later to install the package, and for development and build tooling.
 
 If you are using Sync Gateway or App Services as a backend for your browser-based applications, you should enable CORS before you can synchronize data:
 
