@@ -16,6 +16,8 @@ _Abstract -- Getting you up and running quickly with Couchbase Lite JavaScript_ 
 == Introduction
 
 Couchbase Lite JavaScript is distributed as an npm package and supports development in both JavaScript and TypeScript.
+It runs in web browsers.
+For the browser versions, see xref:supported-browsers.adoc[Supported Browsers].
 
 [#installation]
 == Installation
@@ -44,21 +46,66 @@ After installing, verify that Couchbase Lite is correctly installed.
 [#check-import]
 === Verify Import
 
-Create a simple test file:
-
+. In the folder where you installed the package, create a file called `test.js`:
++
 [source,javascript]
 ----
 include::example$code_snippets/code_snippets.ts[tags="gs-test-file-label;imp-database;imp-version;imp-gap;gs-verify-version", indent=0]
 ----
+
+. In the same folder, create a file called `index.html` that loads `test.js`:
++
+[source,html]
+----
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Couchbase Lite test</title>
+  </head>
+  <body>
+    <script type="module" src="test.js"></script>
+  </body>
+</html>
+----
++
+If your project already has an `index.html` file, use a different name, such as `test.html`.
+
+. In a terminal, in the same folder, start a local development server with https://vite.dev/[Vite]:
++
+[source,bash]
+----
+npx vite
+----
++
+If npm asks to install Vite, enter `y`.
+
+. In a web browser, open the local URL that Vite prints, such as `+http://localhost:5173/+`.
+If you used a different file name, add it to the URL, such as `+http://localhost:5173/test.html+`.
+
+. Open the browser's developer tools and select the *Console* tab.
+The console shows `Couchbase Lite version:` followed by the version number.
 
 [#basic-functionality-test]
 === Test Basic Functionality
 
 Test creating a database:
 
+. Replace the contents of `test.js` with the following code:
++
 [source,javascript]
 ----
 include::example$code_snippets/code_snippets.ts[tags="imp-database;imp-gap;gs-basic-test", indent=0]
+----
+
+. With the development server running, reload the page in your browser.
+The console includes these messages:
++
+[source,text]
+----
+✓ Database created successfully
+✓ Database closed successfully
+✓ Database deleted successfully
 ----
 
 
