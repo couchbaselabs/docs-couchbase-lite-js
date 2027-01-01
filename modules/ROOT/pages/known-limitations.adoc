@@ -18,9 +18,11 @@ This page documents known limitations and constraints specific to Couchbase Lite
 [#backend-compatibility]
 == Backend Compatibility
 
-*Does not work with Couchbase Lite Edge Server*
+*Couchbase Edge Server*
 
-CBL-JS clients cannot connect to Edge Server, which is designed only for native Couchbase Lite platforms (C, Swift, Java, Android, .NET, Objective-C).
+CBL-JS clients can replicate with Couchbase Edge Server 1.1 or later, with CORS configured on Edge Server.
+Session authentication requires Edge Server 1.1.1 or later.
+For more information, see xref:couchbase-edge-server:rest-based-access:cors.adoc[].
 
 CORS configuration is required for data synchronization using Sync Gateway or Capella App Services -- see xref:gs-prereqs.adoc#prerequisites[Prerequisites].
 
