@@ -62,8 +62,8 @@ See xref:supported-browsers.adoc[] for detailed browser version requirements and
 **Progressive Web Apps (PWA):** Full support for installable web applications with Service Worker integration
 
 
-IMPORTANT: Couchbase Lite JavaScript does not currently work with Couchbase Lite Edge Server.
-Use Sync Gateway or Capella App Services for data synchronization.
+Couchbase Lite JavaScript can also replicate with Couchbase Edge Server 1.1 or later.
+For more information, see xref:known-limitations.adoc#backend-compatibility[Backend Compatibility].
 
 
 [#related-content]
